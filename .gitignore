@@ -1,0 +1,16 @@
+# venv
+venv/
+
+# python
+__pycache__/
+*.pyo
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# data
+cubicasa5k.zip
+cubicasa5k_extracted/
+model_best_val_loss_var.pkl
+
